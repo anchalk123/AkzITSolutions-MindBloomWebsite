@@ -1,5 +1,5 @@
 # AkzITSolutions-MindBloomWebsite
-Task 1-Responsive Business Website (MindBloom) developed using HTML, CSS, and JavaScript with Home, About, Services, and Contact pages, featuring a modern and responsive design.| @AkzITSolutions
+Responsive Business Website (MindBloom) developed using HTML, CSS, and JavaScript with Home, About, Services, and Contact pages, featuring a modern and responsive design.| @AkzITSolutions
 
 
 ## About the Project
@@ -59,6 +59,8 @@ GitHub: anchalk123
 Repository:
 https://github.com/anchalk123/AkzITSolutions-MindBloomWebsite
 
-## License
+## Internship
 
-This project is created for educational and learning purposes.
+Frontend Development Internship 2026
+Company: AkzIT Solutions
+Project: MindBloom Website
