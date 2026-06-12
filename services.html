@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindBloom - Our Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><h2>Mind<span class="highlight">Bloom</span></h2></div>
+        <div class="nav-actions-wrapper">
+            <ul class="navlink">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" class="active-link">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="theme-toggle-btn" id="themeToggle">🌙</button>
+            <div class="hamburger">☰</div>
+        </div>
+    </nav>
+
+    <div class="service">
+        <h1>Our Services</h1>
+        <p class="subtitle">We deliver industry-leading expertise to help accelerate your personal and professional growth journey.</p>
+        
+        <div class="service-container">
+            <div class="servicebox">
+                <div class="icon-wrapper"><span class="icon">💻</span></div>
+                <h3>Web Development</h3>
+                <p>Create high-performing, secure, ultra-responsive websites using state-of-the-art web architectures.</p>
+                <button class="learn-more" data-service="Web Development">Learn More <span>→</span></button>
+            </div>
+            <div class="servicebox">
+                <div class="icon-wrapper"><span class="icon">🎨</span></div>
+                <h3>UI/UX Design</h3>
+                <p>Craft user journeys and gorgeous high-fidelity design systems built on consumer behavior strategies.</p>
+                <button class="learn-more" data-service="UI/UX Design">Learn More <span>→</span></button>
+            </div>
+            <div class="servicebox">
+                <div class="icon-wrapper"><span class="icon">📈</span></div>
+                <h3>Digital Marketing</h3>
+                <p>Scale business engagement through systematic SEO architectures, funnels, and data-backed ad models.</p>
+                <button class="learn-more" data-service="Digital Marketing">Learn More <span>→</span></button>
+            </div>
+            <div class="servicebox">
+                <div class="icon-wrapper"><span class="icon">🤝</span></div>
+                <h3>Business Consulting</h3>
+                <p>Acquire actionable optimization techniques and clear methodologies to rapidly scale enterprise growth.</p>
+                <button class="learn-more" data-service="Business Consulting">Learn More <span>→</span></button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col"><h2>Mind<span class="highlight">Bloom</span></h2><p>Building brighter careers and successful businesses with genuine guidance.</p></div>
+            <div class="footerlink">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col"><h3>Contact Info</h3><p>Email: info@mindbloom.com</p><p>Phone: +123 456 7891</p></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 MindBloom. All Rights Reserved.</p></div>
+    </footer>
+
+    <div class="modal" id="getStartedModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Get Started</h2>
+            <p id="modalSubtitle">Fill your details below.</p>
+            <form id="modalForm">
+                <input type="text" placeholder="Your Full Name" required>
+                <input type="email" placeholder="Your Email Address" required>
+                <textarea rows="4" id="modalTextarea" required></textarea>
+                <button type="submit">Submit Details</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindBloom - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><h2>Mind<span class="highlight">Bloom</span></h2></div>
+        <div class="nav-actions-wrapper">
+            <ul class="navlink">
+                <li><a href="index.html" class="active-link">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="theme-toggle-btn" id="themeToggle">🌙</button>
+            <div class="hamburger">☰</div>
+        </div>
+    </nav>
+
+    <div class="section">
+        <div class="main">
+            <h1>Build Your <span class="highlight">Future</span> With Us</h1>
+            <p>We help students and professionals grow their careers with practical guidance, skills, and real opportunities.</p>
+            <button id="heroGetStarted">Get Started Now</button>
+        </div>
+        <div class="image">
+            <img src="design busi.jpg" alt="Career Growth">
+        </div>
+    </div>
+
+    <div class="start">
+        <div class="box"><h2>500+</h2><p>Students Trained</p></div>
+        <div class="box"><h2>200+</h2><p>Successful Placements</p></div>
+        <div class="box"><h2>60+</h2><p>Industry Mentors</p></div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h2>Mind<span class="highlight">Bloom</span></h2>
+                <p>Building brighter careers and successful businesses with genuine guidance.</p>
+            </div>
+            <div class="footerlink">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <p>Email: info@mindbloom.com</p>
+                <p>Phone: +123 456 7891</p>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 MindBloom. All Rights Reserved.</p></div>
+    </footer>
+
+    <div class="modal" id="getStartedModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Get Started with MindBloom</h2>
+            <p id="modalSubtitle">Please enter your details and our mentors will connect with you shortly.</p>
+            <form id="modalForm">
+                <input type="text" placeholder="Your Full Name" required>
+                <input type="email" placeholder="Your Email Address" required>
+                <textarea rows="4" id="modalTextarea" placeholder="Tell us about your requirements or goals..." required></textarea>
+                <button type="submit">Submit Details</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="home.js"></script>
+</body>
+</html>
