@@ -1,6 +1,10 @@
 # AkzITSolutions-MindBloomWebsite
 Responsive Business Website (MindBloom) developed using HTML, CSS, and JavaScript with Home, About, Services, and Contact pages, featuring a modern and responsive design.| @AkzITSolutions
 
+ ## MindBloom Website
+
+## Live Demo
+https://mindbloom-website.onrender.com
 
 ## About the Project
 
